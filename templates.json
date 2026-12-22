@@ -1,0 +1,48 @@
+{
+  "card1": {
+    "name": "答题卡1：8题圆形选项",
+    "geometry": "magenta_table",
+    "size": [1000, 1000],
+    "shape": "circle",
+    "option_size": [86, 86],
+    "search_radius": 20,
+    "columns": [235, 448, 660, 875],
+    "rows": [72, 183, 304, 417, 563, 675, 797, 909],
+    "fill_min": 0.65,
+    "uncertain_min": 0.42,
+    "answer_key": "ABDCBCDD"
+  },
+  "card2": {
+    "name": "答题卡2：20题圆形选项",
+    "geometry": "four_markers",
+    "size": [1000, 1200],
+    "shape": "circle",
+    "option_size": [28, 30],
+    "search_radius": 14,
+    "groups": [
+      [[124, 497], [365, 510], [400, 1141], [156, 1117]],
+      [[622, 514], [895, 516], [921, 1194], [646, 1159]]
+    ],
+    "rows_per_group": 10,
+    "fill_min": 0.55,
+    "uncertain_min": 0.16,
+    "answer_key": "ACADBBCBDCBACABADDBC"
+  },
+  "card3": {
+    "name": "答题卡3：20题矩形选项",
+    "geometry": "four_markers",
+    "size": [1000, 1200],
+    "shape": "rectangle",
+    "option_size": [38, 30],
+    "search_radius": 14,
+    "groups": [
+      [[140, 552], [407, 557], [413, 1165], [157, 1152]],
+      [[624, 556], [901, 546], [881, 1168], [615, 1168]]
+    ],
+    "rows_per_group": 10,
+    "fill_min": 0.55,
+    "uncertain_min": 0.14,
+    "weak_stroke_min": 0.15,
+    "answer_key": "CACBADCBDCADBCACBBDC"
+  }
+}
